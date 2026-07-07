@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="108" r="86" fill="#111118" stroke="url(#metal)" stroke-width="5"/>
+  <path d="M48 108 A 72 72 0 0 1 120 40" stroke="url(#amber)" stroke-width="8" fill="none"/>
+  <path d="M192 108 A 72 72 0 0 1 120 176" stroke="url(#amber)" stroke-width="8" fill="none"/>
+  <g transform="translate(120,108) rotate(-52)">
+    <path d="M-48,-2.5 L-14,-2.5 L-14,-9.5 L-6,-9.5 L-6,-16.5 L6,-16.5 L6,-9.5 L14,-9.5 L14,-2.5 L48,-2.5 L48,2.5 L14,2.5 L14,9.5 L6,9.5 L6,16.5 L-6,16.5 L-6,9.5 L-14,9.5 L-14,2.5 L-48,2.5 Z" fill="url(#metal)"/>
+  </g>
+  <g transform="translate(120,108) rotate(52)">
+    <path d="M-48,-2 L-20,-2 L-20,2 L-48,2 Z" fill="url(#metal)"/>
+    <circle cx="8" cy="0" r="10" fill="#111118" stroke="url(#metal)" stroke-width="1.5"/>
+    <rect x="4" y="-4" width="8" height="8" fill="#08080c"/>
+  </g>
+  <path d="M68 178 L120 228 L172 178 L158 168 L82 168 Z" fill="#111118" stroke="url(#metal)" stroke-width="2.5"/>
+</svg>
